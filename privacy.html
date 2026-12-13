@@ -33,7 +33,8 @@
       <li>
         <b>Запрос.</b> Название товара уходит на сайты аптек, маркетплейсов и поставщиков, чтобы получить
         цены. Телефон открывает их страницы поиска сам. Веб-страница делает это через сервер МедПоиска в
-        Cloudflare, сервер запрос не хранит.
+        Cloudflare. Сервер кэширует результаты по тексту запроса до 30 минут, чтобы не обращаться к продавцам
+        повторно.
       </li>
       <li>
         <b>Местоположение.</b> Кнопка «Рядом со мной» спрашивает примерное или точное местоположение. МедПоиск
@@ -82,7 +83,8 @@
         <li>
           <b>Search text.</b> The item name goes to the sites of pharmacies, marketplaces and suppliers to get
           their prices. The phone opens their search pages itself. The web page does it through the МедПоиск
-          server at Cloudflare, and the server doesn't store the search.
+          server at Cloudflare. The server caches results by search text for up to 30 minutes to avoid
+          repeated requests to sellers.
         </li>
         <li>
           <b>Location.</b> The Near me button asks for the approximate or precise location. МедПоиск uses it
